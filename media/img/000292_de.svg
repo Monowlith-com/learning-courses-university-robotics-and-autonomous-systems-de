@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" role="img" aria-labelledby="title description" lang="de">
+  <title id="title">Steuerung, Regelung und Autonomie</title>
+  <desc id="description">Oben führt ein fester Befehl zum Antrieb. In der Mitte läuft die gemessene Position von der Bewegung zum Soll-Ist-Vergleich zurück. Unten bestimmen Auftrag und Verfügbarkeit die Auswahl eines zulässigen Ziels für einen Regelkreis.</desc>
+  <defs>
+  <marker id="arrow" orient="auto" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6">
+    <path d="M1 1 L10 6 L1 11 Z" fill="#214f77"/>
+  </marker>
+  <pattern id="hatch" patternUnits="userSpaceOnUse" width="8" height="8">
+    <rect width="8" height="8" fill="#fff"/>
+    <path d="M-2 2 L2 -2 M0 8 L8 0 M6 10 L10 6" fill="none" stroke="#a5b0ba" stroke-width="1.05"/>
+  </pattern>
+</defs>
+  <g font-family="Arial, Liberation Sans, sans-serif">
+    <rect x="0" y="0" width="960" height="600" fill="#fff" stroke="none" stroke-width="1.7"/>
+    <text x="59" y="58" font-size="33" font-weight="700" text-anchor="start" fill="#17222e">Steuerung, Regelung und Autonomie</text>
+    <text x="59" y="89" font-size="18" text-anchor="start" fill="#4b5967">Drei Signalpfade für Befehl, Rückkopplung und zulässige Zielwahl</text>
+    <line x1="59" y1="108" x2="900" y2="108" stroke="#d3d9df" stroke-width="1.6"/>
+    <text x="59" y="153" font-size="21" font-weight="700" text-anchor="start" fill="#17222e">Steuerung</text>
+    <text x="899" y="153" font-size="16" text-anchor="end" fill="#4b5967">Festes Kommando</text>
+    <line x1="59" y1="225" x2="900" y2="225" stroke="#d3d9df" stroke-width="1.8"/>
+    <text x="59" y="263" font-size="21" font-weight="700" text-anchor="start" fill="#17222e">Regelung</text>
+    <text x="899" y="263" font-size="16" text-anchor="end" fill="#4b5967">Abweichung messen</text>
+    <line x1="59" y1="389" x2="900" y2="389" stroke="#d3d9df" stroke-width="1.8"/>
+    <text x="59" y="426" font-size="21" font-weight="700" text-anchor="start" fill="#17222e">Autonomie</text>
+    <text x="899" y="426" font-size="16" text-anchor="end" fill="#4b5967">Begrenzte Zielwahl</text>
+    <rect x="62" y="171" width="201" height="42" rx="6" fill="white" stroke="#17222e" stroke-width="1.7"/>
+    <text x="162.5" y="198.0" font-size="19" font-weight="700" text-anchor="middle" fill="#17222e">Fester Befehl</text>
+    <rect x="332" y="171" width="171" height="42" rx="6" fill="white" stroke="#17222e" stroke-width="1.7"/>
+    <text x="417.5" y="198.0" font-size="19" font-weight="700" text-anchor="middle" fill="#17222e">Antrieb</text>
+    <line x1="263" y1="192" x2="332" y2="192" stroke="#214f77" stroke-width="2.2" marker-end="url(#arrow)"/>
+    <rect x="62" y="279" width="150" height="43" rx="6" fill="white" stroke="#17222e" stroke-width="1.7"/>
+    <text x="137.0" y="306.5" font-size="19" font-weight="700" text-anchor="middle" fill="#17222e">Sollposition</text>
+    <rect x="268" y="279" width="171" height="43" rx="6" fill="white" stroke="#17222e" stroke-width="1.7"/>
+    <text x="353.5" y="306.5" font-size="19" font-weight="700" text-anchor="middle" fill="#17222e">Vergleichen</text>
+    <rect x="498" y="279" width="158" height="43" rx="6" fill="white" stroke="#17222e" stroke-width="1.7"/>
+    <text x="577.0" y="306.5" font-size="19" font-weight="700" text-anchor="middle" fill="#17222e">Antrieb</text>
+    <rect x="716" y="279" width="183" height="43" rx="6" fill="white" stroke="#17222e" stroke-width="1.7"/>
+    <text x="807.5" y="306.5" font-size="19" font-weight="700" text-anchor="middle" fill="#17222e">Bewegung</text>
+    <line x1="212" y1="301" x2="268" y2="301" stroke="#214f77" stroke-width="2.2" marker-end="url(#arrow)"/>
+    <line x1="439" y1="301" x2="498" y2="301" stroke="#214f77" stroke-width="2.2" marker-end="url(#arrow)"/>
+    <line x1="656" y1="301" x2="716" y2="301" stroke="#214f77" stroke-width="2.2" marker-end="url(#arrow)"/>
+    <path d="M808 322 V368 H353 V322" fill="none" stroke="#214f77" stroke-width="2.1" stroke-dasharray="7 5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <text x="581" y="359" font-size="17" text-anchor="middle" fill="#214f77">Istposition zurückmelden</text>
+    <rect x="62" y="451" width="220" height="59" rx="6" fill="white" stroke="#17222e" stroke-width="1.7"/>
+    <text x="172.0" y="476.5" font-size="19" font-weight="700" text-anchor="middle" fill="#17222e">Auftrag</text>
+    <text x="172.0" y="501.5" font-size="15.5" text-anchor="middle" fill="#4b5967">Verfügbarkeit prüfen</text>
+    <rect x="336" y="451" width="235" height="59" rx="6" fill="white" stroke="#17222e" stroke-width="1.7"/>
+    <text x="453.5" y="486.5" font-size="19" font-weight="700" text-anchor="middle" fill="#17222e">Zulässiges Ziel wählen</text>
+    <rect x="626" y="451" width="273" height="59" rx="6" fill="white" stroke="#17222e" stroke-width="1.7"/>
+    <text x="762.5" y="476.5" font-size="19" font-weight="700" text-anchor="middle" fill="#17222e">Regelkreis ausführen</text>
+    <text x="762.5" y="501.5" font-size="15.5" text-anchor="middle" fill="#4b5967">Soll- und Istposition</text>
+    <line x1="282" y1="481" x2="336" y2="481" stroke="#214f77" stroke-width="2.2" marker-end="url(#arrow)"/>
+    <line x1="571" y1="481" x2="626" y2="481" stroke="#214f77" stroke-width="2.2" marker-end="url(#arrow)"/>
+    <text x="62" y="552" font-size="16" text-anchor="start" fill="#4b5967">Die Zielwahl bestimmt den Sollwert für den unterlagerten Regelkreis.</text>
+  </g>
+</svg>
